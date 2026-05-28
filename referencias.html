@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Fontes e provas | Airbnb não no Supreme Altos do Central Parque</title>
+<meta name="description" content="Lista completa e verificável de fontes: decisões oficiais do STJ, reportagens sobre crimes em locações por temporada e processos contra plataformas como o Airbnb." />
+<style>
+  :root{
+    --bg:#0f1419;
+    --bg-soft:#161d27;
+    --card:#1c2530;
+    --card-2:#222d3a;
+    --ink:#eef2f7;
+    --ink-soft:#aeb9c7;
+    --ink-dim:#7d8a9a;
+    --brand:#e23744;
+    --brand-dark:#b81f2b;
+    --accent:#3ea6ff;
+    --ok:#39c07a;
+    --warn:#f5a623;
+    --line:#2b3744;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+    --maxw:980px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+  .small{font-size:.86rem}
+
+  /* topbar */
+  .topbar{
+    position:sticky;top:0;z-index:50;backdrop-filter:saturate(140%) blur(8px);
+    background:rgba(15,20,25,.82);border-bottom:1px solid var(--line);
+  }
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;padding:14px 20px}
+  .brandmark{font-weight:800;letter-spacing:-.01em;font-size:1.02rem;color:#fff}
+  .brandmark .dot{color:var(--brand)}
+  .back{
+    display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:10px;
+    border:1px solid var(--line);color:var(--ink);font-weight:600;font-size:.9rem;
+  }
+  .back:hover{background:var(--card);text-decoration:none}
+
+  /* header */
+  header.head{
+    background:radial-gradient(900px 360px at 80% -20%, rgba(62,166,255,.18), transparent 60%),linear-gradient(180deg,#10161e,#0f1419);
+    border-bottom:1px solid var(--line);
+  }
+  .head-inner{padding:54px 20px 40px;max-width:var(--maxw);margin:0 auto}
+  .pill{
+    display:inline-flex;align-items:center;gap:8px;background:rgba(62,166,255,.12);
+    border:1px solid rgba(62,166,255,.4);color:#9fd0ff;padding:6px 14px;border-radius:999px;
+    font-size:.78rem;font-weight:600;text-transform:uppercase;letter-spacing:.3px;
+  }
+  header.head h1{font-size:clamp(1.8rem,4.2vw,2.7rem);margin:16px 0 12px;letter-spacing:-.02em;font-weight:800}
+  header.head p{color:var(--ink-soft);max-width:680px;margin:0;font-size:clamp(1rem,2vw,1.15rem)}
+
+  /* TOC */
+  .toc{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+  .toc a{
+    background:var(--card);border:1px solid var(--line);border-radius:999px;
+    padding:8px 16px;font-size:.88rem;font-weight:600;color:var(--ink-soft);
+  }
+  .toc a:hover{border-color:#3a4a5a;color:#fff;text-decoration:none}
+
+  /* sections */
+  section{padding:46px 0}
+  section.alt{background:var(--bg-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .sec-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:8px}
+  .sec-head h2{font-size:clamp(1.35rem,3vw,1.85rem);margin:0;letter-spacing:-.01em;font-weight:800}
+  .sec-head .badge{
+    font-size:.74rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;
+    padding:4px 10px;border-radius:999px;
+  }
+  .badge.legal{background:rgba(62,166,255,.14);color:#9fd0ff;border:1px solid rgba(62,166,255,.35)}
+  .badge.br{background:rgba(57,192,122,.14);color:#7fe3ad;border:1px solid rgba(57,192,122,.35)}
+  .badge.intl{background:rgba(245,166,35,.14);color:#ffd28a;border:1px solid rgba(245,166,35,.35)}
+  .badge.reg{background:rgba(190,140,255,.14);color:#d4b3ff;border:1px solid rgba(190,140,255,.35)}
+  .sec-sub{color:var(--ink-soft);margin:0 0 26px;max-width:720px}
+
+  /* reference item */
+  .ref-item{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:22px 24px;margin-bottom:16px;transition:border-color .2s, transform .08s;
+  }
+  .ref-item:hover{border-color:#3a4a5a;transform:translateY(-1px)}
+  .ref-item .src-name{
+    display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;
+    color:var(--ink-dim);margin-bottom:8px;
+  }
+  .ref-item h3{margin:0 0 8px;font-size:1.12rem;line-height:1.35}
+  .ref-item .desc{margin:0 0 12px;color:var(--ink-soft);font-size:.97rem}
+  .ref-item blockquote{
+    margin:0 0 14px;padding:12px 16px;background:rgba(62,166,255,.06);
+    border-left:3px solid var(--accent);border-radius:8px;color:#dbe7f3;font-style:italic;font-size:.94rem;
+  }
+  .ref-item .meta{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.8rem;color:var(--ink-dim);margin-bottom:12px}
+  .ref-item .visit{
+    display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:.92rem;
+    border:1px solid var(--line);padding:9px 16px;border-radius:10px;color:var(--ink);
+    word-break:break-all;
+  }
+  .ref-item .visit:hover{background:var(--card-2);text-decoration:none;border-color:var(--accent)}
+  .ref-item .visit .url{color:var(--ink-dim);font-weight:400;font-size:.82rem}
+
+  .notice{
+    background:rgba(245,166,35,.08);border:1px solid rgba(245,166,35,.3);
+    border-radius:12px;padding:16px 18px;color:#f3d6a3;font-size:.9rem;margin-top:8px;
+  }
+  .method{
+    background:var(--card-2);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;
+  }
+  .method h3{margin:0 0 10px}
+  .method ul{margin:0;padding-left:20px;color:var(--ink-soft)}
+  .method li{margin-bottom:8px}
+
+  footer{padding:40px 0;border-top:1px solid var(--line);color:var(--ink-dim);font-size:.86rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:center}
+
+  @media print{
+    .topbar,.toc,.notice{display:none}
+    body{background:#fff;color:#000}
+    .ref-item{border-color:#ccc;page-break-inside:avoid}
+    a{color:#000}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span class="brandmark">Fora Airbnb<span class="dot">.</span> <span style="color:var(--ink-dim);font-weight:500">| Referências</span></span>
+    <a class="back" href="index.html">← Voltar ao flyer</a>
+  </div>
+</div>
+
+<header class="head">
+  <div class="head-inner">
+    <span class="pill">● Fontes verificáveis</span>
+    <h1>Referências e fontes consultadas</h1>
+    <p>
+      Reunimos aqui <strong>todas as fontes</strong> que embasam a campanha, decisões oficiais do Superior
+      Tribunal de Justiça e reportagens de veículos de imprensa. Cada item traz a descrição, a citação relevante
+      e o link direto, para que qualquer morador possa conferir a informação na origem.
+    </p>
+    <nav class="toc">
+      <a href="#stj">⚖️ Decisões do STJ</a>
+      <a href="#brasil">🇧🇷 Casos no Brasil</a>
+      <a href="#internacional">🌎 Casos internacionais</a>
+      <a href="#regulacao">🏛️ Regulação e processos</a>
+      <a href="#metodo">🔎 Metodologia</a>
+    </nav>
+  </div>
+</header>
+
+<!-- =================== STJ =================== -->
+<section id="stj">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Decisões oficiais do STJ</h2>
+      <span class="badge legal">Jurisprudência</span>
+    </div>
+    <p class="sec-sub">Fonte primária: o próprio site do Superior Tribunal de Justiça (stj.jus.br).</p>
+
+    <div class="ref-item">
+      <span class="src-name">STJ · Notícias oficiais</span>
+      <h3>Oferta de imóvel em plataformas como Airbnb exige aprovação do condomínio, define Segunda Seção</h3>
+      <div class="meta"><span>📄 REsp 2.121.055/MG</span><span>👩‍⚖️ Rel. Min. Nancy Andrighi</span><span>🗓️ 07/05/2026</span><span>🗳️ 5 × 4 (Segunda Seção)</span></div>
+      <p class="desc">
+        Decisão mais recente e que uniformizou o entendimento para todo o país. Fixou que, em condomínio de
+        destinação residencial, a locação por temporada/hospedagem de curta duração só é permitida se autorizada
+        por 2/3 dos condôminos; sem isso, é vedada.
+      </p>
+      <blockquote>“A maior rotatividade de pessoas nos condomínios traz consequências para a segurança e o sossego dos moradores. (…) A mudança na destinação do condomínio deve ser aprovada por dois terços dos condôminos; na ausência de tal aprovação, a utilização pretendida está vedada.”</blockquote>
+      <a class="visit" href="https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/07052026-Oferta-de-imovel-em-plataformas-como-Airbnb-exige-aprovacao-do-condominio--define-Segunda-Secao.aspx" target="_blank" rel="noopener">Acessar fonte <span class="url">stj.jus.br</span></a>
+    </div>
+
+    <div class="ref-item">
+      <span class="src-name">STJ · Notícias oficiais</span>
+      <h3>Condomínios residenciais podem impedir uso de imóveis para locação pelo Airbnb, decide Quarta Turma</h3>
+      <div class="meta"><span>📄 REsp 1.819.075/RS</span><span>👨‍⚖️ Rel. Min. Luis Felipe Salomão (vencido)</span><span>🗓️ 20/04/2021</span><span>🗳️ Maioria (Quarta Turma)</span></div>
+      <p class="desc">
+        Precedente que classificou o Airbnb como “contrato atípico de hospedagem”, distinto da locação por temporada,
+        e reconheceu que a convenção de destinação residencial impede a hospedagem remunerada.
+      </p>
+      <blockquote>“Havendo previsão expressa de destinação residencial das unidades do condomínio, será impossível a sua utilização para a atividade de hospedagem remunerada. (…) O direito do proprietário deve harmonizar-se com os direitos relativos à segurança, ao sossego e à saúde.”</blockquote>
+      <a class="visit" href="https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/20042021-Condominios-residenciais-podem-impedir-uso-de-imoveis-para-locacao-pelo-Airbnb--decide-Quarta-Turma.aspx" target="_blank" rel="noopener">Acessar fonte <span class="url">stj.jus.br</span></a>
+    </div>
+
+    <div class="ref-item">
+      <span class="src-name">Migalhas · Portal jurídico</span>
+      <h3>Aluguel de Airbnb em condomínios depende de aprovação em assembleia</h3>
+      <p class="desc">Cobertura jurídica especializada da decisão de 2026, detalhando o quórum de 2/3 e os fundamentos do voto da relatora.</p>
+      <a class="visit" href="https://www.migalhas.com.br/quentes/455451/aluguel-de-airbnb-em-condominios-depende-de-aprovacao-em-assembleia" target="_blank" rel="noopener">Acessar fonte <span class="url">migalhas.com.br</span></a>
+    </div>
+
+    <div class="ref-item">
+      <span class="src-name">CMA Law · Escritório de advocacia</span>
+      <h3>TJSP valida multa aplicada a condômino que aluga imóvel pelo Airbnb</h3>
+      <p class="desc">
+        Demonstra que, além de proibir, o condomínio pode <strong>aplicar multa</strong> a quem insiste na prática
+        em desacordo com a destinação residencial, entendimento já validado pelo Tribunal de Justiça de São Paulo.
+      </p>
+      <a class="visit" href="https://cmalaw.com/conteudos/tj-sp-valida-multa-aplicada-a-condomino-que-aluga-imovel-pelo-airbnb/" target="_blank" rel="noopener">Acessar fonte <span class="url">cmalaw.com</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- =================== BRASIL =================== -->
+<section class="alt" id="brasil">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Casos noticiados no Brasil</h2>
+      <span class="badge br">Imprensa nacional</span>
+    </div>
+    <p class="sec-sub">Reportagens sobre o que <strong>hóspedes de locação por temporada</strong> fizeram contra os moradores e o patrimônio de condomínios brasileiros.</p>
+
+    <div class="ref-item">
+      <span class="src-name">Diário do Rio de Janeiro</span>
+      <h3>Assaltantes alugam apartamento por temporada e fazem reféns em prédio em Copacabana</h3>
+      <div class="meta"><span>📍 Copacabana, Rio de Janeiro/RJ</span><span>🔫 Assalto com reféns</span></div>
+      <p class="desc">
+        Grupo entrou como hóspede de temporada para assaltar os próprios moradores do edifício e fez reféns o modus operandi dos chamados “bandidos short-stay”. Os criminosos foram presos em flagrante.
+      </p>
+      <a class="visit" href="https://diariodorio.com/assaltantes-alugam-apartamento-por-temporada-e-fazem-refens-em-predio-em-copacabana/" target="_blank" rel="noopener">Acessar fonte <span class="url">diariodorio.com</span></a>
+    </div>
+
+    <div class="ref-item">
+      <span class="src-name">SíndicoNet</span>
+      <h3>Falsos inquilinos invadem e roubam apartamento vizinho em SP</h3>
+      <div class="meta"><span>📍 Itaim Bibi, São Paulo/SP</span><span>🗓️ 10/10/2024</span><span>💸 ~R$ 20 mil</span></div>
+      <p class="desc">
+        Dois “hóspedes” alugaram a unidade 65 via plataforma, subiram, arrombaram a porta do apartamento 51 e
+        saíram pela recepção com uma mochila cheia de objetos.
+      </p>
+      <blockquote>“A proprietária do apartamento alugado recebeu uma notificação do Airbnb dizendo que os hóspedes eram suspeitos e orientando o cancelamento da reserva, mas já era tarde demais.”</blockquote>
+      <a class="visit" href="https://www.sindiconet.com.br/informese/falsos-inquilinos-roubo-condominio-sp-noticias-seguranca" target="_blank" rel="noopener">Acessar fonte <span class="url">sindiconet.com.br</span></a>
+    </div>
+
+    <div class="ref-item">
+      <span class="src-name">SBT News</span>
+      <h3>Bandidos alugam imóveis por temporada para roubar condomínios em SP</h3>
+      <div class="meta"><span>📍 São Paulo/SP</span><span>🕵️ Estudam a rotina dos vizinhos</span></div>
+      <p class="desc">
+        Entrando como hóspedes, criminosos monitoram por dias quais apartamentos estão vazios (inclusive
+        interfonando) e furtam os vizinhos por dentro do condomínio.
+      </p>
+      <a class="visit" href="https://sbtnews.sbt.com.br/noticia/brasil/bandidos-alugam-imoveis-por-temporada-para-roubar-condominios-em-sp" target="_blank" rel="noopener">Acessar fonte <span class="url">sbtnews.sbt.com.br</span></a>
+    </div>
+
+    <div class="ref-item">
+      <span class="src-name">Band</span>
+      <h3>Criminosos alugam apartamento e furtam outras unidades em prédio de luxo em SP</h3>
+      <div class="meta"><span>📍 Panamby, São Paulo/SP</span><span>💎 Relógios, joias e eletrônicos levados</span></div>
+      <p class="desc">
+        Câmeras de segurança registraram os “hóspedes” chegando ao imóvel alugado. Durante a ação, levaram
+        relógios de luxo, roupas de grife, joias e eletrônicos das unidades vizinhas.
+      </p>
+      <a class="visit" href="https://www.band.com.br/noticias/bora-brasil/ultimas/criminosos-alugam-apartamento-e-furtam-outras-unidades-em-predio-de-luxo-em-sp-16676959" target="_blank" rel="noopener">Acessar fonte <span class="url">band.com.br</span></a>
+    </div>
+
+    <div class="ref-item">
+      <span class="src-name">Migalhas · Portal jurídico</span>
+      <h3>Festas, drogas, prostituição e depredação: o impacto da temporada no condomínio</h3>
+      <div class="meta"><span>📍 Brasil</span><span>🌙 Sossego, segurança e salubridade</span></div>
+      <p class="desc">
+        Ao cobrir a decisão do STJ, a publicação resume os problemas que a alta rotatividade de hóspedes traz para
+        os moradores.
+      </p>
+      <blockquote>“Festas barulhentas, consumo de drogas, prostituição e depredação dos edifícios são problemas decorrentes do uso indiscriminado de imóveis alugados por temporada.”</blockquote>
+      <a class="visit" href="https://www.migalhas.com.br/quentes/455451/aluguel-de-airbnb-em-condominios-depende-de-aprovacao-em-assembleia" target="_blank" rel="noopener">Acessar fonte <span class="url">migalhas.com.br</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- =================== INTERNACIONAL =================== -->
+<section id="internacional">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Casos internacionais</h2>
+      <span class="badge intl">Imprensa internacional</span>
+    </div>
+    <p class="sec-sub">Caso de grande repercussão em que <strong>hóspedes</strong> levaram violência para dentro de uma comunidade, e que motivou processo e mudança de política na plataforma.</p>
+
+    <div class="ref-item">
+      <span class="src-name">Courthouse News Service</span>
+      <h3>Festa de hóspedes termina em tiroteio fatal: 5 mortos (Massacre de Orinda)</h3>
+      <div class="meta"><span>📍 Orinda, Califórnia/EUA</span><span>🗓️ 31/10/2019</span><span>⚰️ 5 mortos</span></div>
+      <p class="desc">
+        Hóspedes alugaram a casa sob o pretexto de “reunião de família” e promoveram uma festa de mais de 100
+        pessoas, anunciada como “Airbnb mansion party”. Houve tiroteio com cinco mortos. A família de uma vítima
+        processou o Airbnb e os proprietários, e o episódio levou o Airbnb a banir festas globalmente.
+      </p>
+      <a class="visit" href="https://www.courthousenews.com/airbnb-sued-over-deadly-halloween-shooting-at-rental-house/" target="_blank" rel="noopener">Acessar fonte <span class="url">courthousenews.com</span></a>
+    </div>
+
+    <div class="ref-item">
+      <span class="src-name">Wikipedia (com fontes citadas)</span>
+      <h3>Orinda shooting: verbete com cronologia e referências</h3>
+      <div class="meta"><span>📍 Orinda, Califórnia/EUA</span><span>🔗 Reúne várias fontes primárias</span></div>
+      <p class="desc">
+        Verbete que consolida a cronologia do caso, vítimas, investigação e ações judiciais, com links para as
+        reportagens originais (CBS, KTVU, etc.). Útil como ponto de partida para checar as fontes primárias.
+      </p>
+      <a class="visit" href="https://en.wikipedia.org/wiki/Orinda_shooting" target="_blank" rel="noopener">Acessar fonte <span class="url">en.wikipedia.org</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- =================== REGULAÇÃO =================== -->
+<section class="alt" id="regulacao">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Regulação e segurança da plataforma</h2>
+      <span class="badge reg">Contexto regulatório</span>
+    </div>
+    <p class="sec-sub">O que o próprio Airbnb verifica (e não verifica) e cidades que restringiram a prática por causa de seus impactos.</p>
+
+    <div class="ref-item">
+      <span class="src-name">Airbnb · Central de Ajuda (oficial)</span>
+      <h3>O Airbnb não faz verificação de antecedentes criminais no Brasil</h3>
+      <div class="meta"><span>🌎 Checagem criminal só em alguns países</span><span>⚠️ A própria empresa admite limitações</span></div>
+      <p class="desc">
+        Pela documentação oficial do Airbnb, a verificação de antecedentes criminais é feita apenas em países
+        selecionados (como EUA e Índia, e parcialmente Canadá, México e Reino Unido). O Brasil não está incluído.
+        A empresa ainda alerta que os usuários não devem confiar nessas verificações para identificar condenações.
+      </p>
+      <blockquote>“The information we receive may not be comprehensive. (...) We do not run background checks on all users.”</blockquote>
+      <a class="visit" href="https://www.airbnb.com/help/article/3095" target="_blank" rel="noopener">Acessar fonte <span class="url">airbnb.com/help</span></a>
+    </div>
+
+    <div class="ref-item">
+      <span class="src-name">Bloomberg Línea</span>
+      <h3>Justiça rejeita tentativa do Airbnb de suspender lei contra aluguel de temporada em NY</h3>
+      <div class="meta"><span>📍 Nova York/EUA</span><span>📜 Local Law 18 (2023)</span></div>
+      <p class="desc">
+        Nova York aprovou uma lei que praticamente baniu o aluguel de curta temporada de imóveis inteiros, exigindo
+        registro e presença do anfitrião. O Airbnb tentou derrubar a lei na Justiça e perdeu, sinal do peso
+        regulatório que o tema vem ganhando.
+      </p>
+      <a class="visit" href="https://www.bloomberglinea.com.br/2023/08/09/justica-rejeita-tentativa-do-airbnb-de-suspender-lei-contra-aluguel-curto-em-ny/" target="_blank" rel="noopener">Acessar fonte <span class="url">bloomberglinea.com.br</span></a>
+    </div>
+
+    <div class="ref-item">
+      <span class="src-name">Terra</span>
+      <h3>Nova York e a lei de 2023 para proteger moradias da “predação” do Airbnb: dois anos depois</h3>
+      <div class="meta"><span>📍 Nova York/EUA</span><span>🏨 Balanço dos efeitos</span></div>
+      <p class="desc">
+        Análise dos efeitos da Local Law 18 dois anos após sua entrada em vigor, incluindo a queda drástica
+        do número de imóveis ofertados na plataforma na cidade.
+      </p>
+      <a class="visit" href="https://www.terra.com.br/byte/em-2023-nova-york-baixou-uma-lei-para-proteger-as-habitacoes-da-predacao-do-airbnb-dois-anos-depois-apenas-os-hoteis-estao-satisfeitos,5994e98f8fb575495a2b4e8b289fb5b1dd98euzs.html" target="_blank" rel="noopener">Acessar fonte <span class="url">terra.com.br</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- =================== METODOLOGIA =================== -->
+<section id="metodo">
+  <div class="wrap">
+    <div class="sec-head"><h2>Metodologia e ressalvas</h2></div>
+    <div class="method">
+      <h3>Como estas fontes foram selecionadas</h3>
+      <ul>
+        <li>Priorizamos <strong>fontes primárias</strong> (site oficial do STJ) para as informações jurídicas.</li>
+        <li>Para os casos de crimes, usamos <strong>veículos de imprensa estabelecidos</strong> (SBT, Band, Diário do Rio, SíndicoNet, Migalhas, Courthouse News, Bloomberg Línea, entre outros).</li>
+        <li>Cada afirmação relevante na campanha tem um link direto para a reportagem ou decisão de origem, permitindo verificação independente.</li>
+        <li>Casos que não puderam ser confirmados por fonte confiável foram <strong>deliberadamente deixados de fora</strong>.</li>
+      </ul>
+      <div class="notice">
+        <strong>Aviso:</strong> os crimes citados são casos específicos e noticiados; não significam que todo
+        hóspede aja de má-fé. O foco do material é o risco que a <em>entrada contínua de estranhos sem vínculo</em>
+        (na condição de hóspedes de temporada) representa para a segurança e o sossego dos moradores, vulnerabilidade
+        reconhecida pelo próprio STJ. Este conteúdo é informativo e não substitui aconselhamento jurídico profissional.
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <strong style="color:var(--ink)">Pelo uso residencial do nosso condomínio</strong><br/>
+      Iniciativa dos moradores · Condomínio Supreme Altos do Central Parque
+    </div>
+    <a class="back" href="index.html">← Voltar ao flyer</a>
+  </div>
+</footer>
+
+</body>
+</html>
